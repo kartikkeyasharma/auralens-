@@ -1,0 +1,101 @@
+user_query,task_type,recommended_tool,alternative_tool_1,alternative_tool_2,reason,category
+best ai for making ppt,presentation,Gamma AI,Beautiful.ai,Tome,Specialized in AI-generated slides with smart layouts,Productivity
+create a presentation on climate change,presentation,Gamma AI,SlidesAI,Decktopus,Best for auto-generating structured slide decks,Productivity
+make slides for my college project,presentation,Gamma AI,Beautiful.ai,Canva AI,Optimized for academic presentations,Productivity
+help me write python code,coding,GitHub Copilot,Codeium,Tabnine,Trained on billions of lines of code for accurate suggestions,Development
+debug my javascript code,coding,GitHub Copilot,Cursor AI,Codeium,Best in-line code debugging and explanation,Development
+write a REST API in flask,coding,GitHub Copilot,Cursor AI,ChatGPT,Understands frameworks and boilerplate generation,Development
+explain this code to me,coding,ChatGPT,Claude AI,Gemini,Best at detailed code explanation in plain language,Development
+generate a realistic portrait,image_generation,Midjourney,DALL-E 3,Stable Diffusion,Highest quality photorealistic image generation,Creative
+create a logo for my startup,image_generation,Adobe Firefly,Looka,Canva AI,Best for brand-safe commercial logo generation,Creative
+make an anime style illustration,image_generation,NovelAI,Stable Diffusion,Midjourney,Specialized in anime and manga art styles,Creative
+remove background from image,image_editing,Remove.bg,Adobe Firefly,Canva AI,Industry standard for instant background removal,Creative
+enhance photo quality,image_editing,Topaz Photo AI,Adobe Firefly,Remini,Best AI upscaling and photo enhancement tool,Creative
+write a blog post about technology,writing,ChatGPT,Claude AI,Jasper AI,Best for long-form structured content generation,Writing
+write an email to my professor,writing,ChatGPT,Grammarly AI,Claude AI,Understands formal tone and academic context,Writing
+summarize this research paper,research,Perplexity AI,Claude AI,ChatGPT,Best at citing sources and academic summarization,Research
+find recent news about AI,research,Perplexity AI,Google Gemini,ChatGPT,Searches live web with source citations,Research
+write a product description,writing,Jasper AI,ChatGPT,Copy.ai,Specialized for marketing and e-commerce copy,Writing
+create social media captions,writing,Copy.ai,ChatGPT,Jasper AI,Optimized for short punchy social media content,Writing
+generate a video from text,video_generation,Runway ML,Pika Labs,Sora,Leading text-to-video generation platform,Creative
+create an explainer video,video_generation,Pictory AI,Synthesia,Runway ML,Best for script-to-video with AI avatars,Creative
+add subtitles to my video,video_editing,Descript,Adobe Premiere AI,Kapwing,Automated AI transcription and subtitle insertion,Creative
+generate background music,audio_generation,Suno AI,Udio,Mubert,Best AI music generation from text descriptions,Creative
+convert text to speech,audio_generation,ElevenLabs,Murf AI,Play.ht,Most natural sounding AI voice synthesis,Creative
+translate my document,translation,DeepL,Google Translate,ChatGPT,Most accurate neural machine translation available,Language
+check grammar in my essay,grammar,Grammarly AI,ProWritingAid,ChatGPT,Industry standard for grammar and style checking,Writing
+best ai for data analysis,data_analysis,Julius AI,ChatGPT Code Interpreter,Google Gemini,Specialized for CSV and data visualization analysis,Analytics
+analyze my spreadsheet,data_analysis,Julius AI,ChatGPT Code Interpreter,Rows AI,Best for natural language spreadsheet analysis,Analytics
+create a chatbot for my website,development,Botpress,Voiceflow,ChatGPT API,Best no-code chatbot builder with AI,Development
+build a landing page,development,Framer AI,Wix AI,10Web,AI-powered website generation from description,Development
+best ai for studying,education,Khanmigo,Socratic,ChatGPT,Personalized tutoring and concept explanation,Education
+help me understand calculus,education,Khanmigo,Wolfram Alpha,ChatGPT,Best for step-by-step math explanation,Education
+create flashcards from notes,education,Anki AI,Quizlet AI,ChatGPT,Automated flashcard generation from study material,Education
+write a resume,career,Kickresume,Resume.io AI,ChatGPT,AI-optimized resume formatting and content,Career
+prepare for job interview,career,Interview Warmup,ChatGPT,Claude AI,Best for mock interview practice and feedback,Career
+write a cover letter,career,Kickresume,ChatGPT,Jasper AI,Tailored cover letter generation for job applications,Career
+best ai for legal documents,legal,Harvey AI,DoNotPay,ChatGPT,Specialized legal AI for document drafting,Legal
+summarize a contract,legal,Claude AI,ChatGPT,Gemini,Best for long document comprehension and summarization,Legal
+create a business plan,business,ChatGPT,Claude AI,Notion AI,Structured business planning and market analysis,Business
+analyze competitor websites,business,Semrush AI,ChatGPT,Perplexity AI,Best for competitive intelligence gathering,Business
+generate product ideas,business,ChatGPT,Claude AI,Notion AI,Creative ideation and market research synthesis,Business
+best ai for math problems,education,Wolfram Alpha,Photomath,ChatGPT,Symbolic computation and step-by-step math solving,Education
+solve physics equations,education,Wolfram Alpha,ChatGPT,Claude AI,Handles complex scientific calculations,Education
+write a short story,creative_writing,Claude AI,ChatGPT,Sudowrite,Best for creative narrative generation with nuance,Creative
+write song lyrics,creative_writing,ChatGPT,Claude AI,Suno AI,Strong rhyme scheme and lyrical structure generation,Creative
+create a poem,creative_writing,Claude AI,ChatGPT,Rytr,Most creative and stylistically aware AI for poetry,Creative
+edit my writing for tone,writing,Grammarly AI,Claude AI,ProWritingAid,Best for tone and style adjustment suggestions,Writing
+paraphrase this paragraph,writing,QuillBot,ChatGPT,Claude AI,Industry leading paraphrasing tool,Writing
+best ai for SEO,marketing,Surfer SEO,ChatGPT,Semrush AI,Specialized AI for search engine optimization,Marketing
+write meta descriptions,marketing,Surfer SEO,ChatGPT,Copy.ai,Optimized for SEO-friendly content creation,Marketing
+create ad copy,marketing,Jasper AI,Copy.ai,ChatGPT,Specialized for high-converting ad copywriting,Marketing
+generate hashtags for instagram,marketing,Flick AI,ChatGPT,Hashtagify,AI-powered hashtag research and generation,Marketing
+analyze sentiment of reviews,data_analysis,MonkeyLearn,ChatGPT,Claude AI,Specialized NLP for sentiment classification,Analytics
+predict sales trends,data_analysis,ChatGPT Code Interpreter,Julius AI,Tableau AI,Best for statistical forecasting with explanation,Analytics
+create a mind map,productivity,Whimsical AI,MindMeister AI,ChatGPT,Visual thinking and idea organization,Productivity
+summarize a youtube video,research,Summarize.tech,ChatGPT,Claude AI,Automated video transcript summarization,Research
+best ai for note taking,productivity,Notion AI,Obsidian AI,Mem AI,Intelligent note organization and synthesis,Productivity
+organize my tasks,productivity,Motion AI,Todoist AI,Notion AI,AI-powered task prioritization and scheduling,Productivity
+write a scientific report,writing,Claude AI,ChatGPT,Perplexity AI,Best for technical and scientific writing accuracy,Writing
+help with literature review,research,Elicit AI,Consensus AI,Perplexity AI,Specialized for academic literature discovery,Research
+find academic papers,research,Semantic Scholar,Elicit AI,Perplexity AI,AI-powered academic search engine,Research
+create infographic,design,Canva AI,Adobe Express AI,Piktochart AI,Best for AI-assisted visual data presentation,Design
+design a logo,design,Looka,Adobe Firefly,Canva AI,AI logo generation with brand customization,Design
+create thumbnail for youtube,design,Canva AI,Adobe Firefly,Fotor AI,Optimized for YouTube click-through thumbnail design,Design
+best ai for coding interview prep,career,LeetCode AI,AlgoExpert,ChatGPT,AI-guided coding practice and interview prep,Career
+explain machine learning concepts,education,ChatGPT,Claude AI,Gemini,Best for clear conceptual AI/ML explanation,Education
+best ai for financial analysis,finance,Bloomberg GPT,ChatGPT,Julius AI,Specialized financial data analysis and forecasting,Finance
+create a budget plan,finance,ChatGPT,Claude AI,Cleo AI,Personal finance planning and budget optimization,Finance
+write a python script for data cleaning,coding,GitHub Copilot,ChatGPT,Claude AI,Best for generating data manipulation scripts,Development
+create a database schema,coding,ChatGPT,GitHub Copilot,Claude AI,Strong at designing relational database structures,Development
+best ai for customer support,business,Intercom AI,Freshdesk AI,Zendesk AI,Automated customer support ticket resolution,Business
+write product reviews,writing,ChatGPT,Jasper AI,Copy.ai,Natural review generation with sentiment awareness,Writing
+best ai for language learning,education,Duolingo Max,ChatGPT,Pimsleur AI,Gamified AI language learning with conversation practice,Education
+practice speaking english,education,Duolingo Max,ChatGPT,Speeko AI,AI conversation partner for language practice,Education
+create a workout plan,health,ChatGPT,Freeletics AI,Future AI,Personalized fitness planning and exercise recommendation,Health
+plan a healthy diet,health,ChatGPT,Noom AI,Lose It AI,Nutritional planning and meal recommendation,Health
+best ai for mental health,health,Woebot,Wysa,ChatGPT,Clinically validated AI mental wellness chatbot,Health
+write a press release,writing,ChatGPT,Jasper AI,Claude AI,Professional PR writing and news announcement drafting,Writing
+create a newsletter,writing,Mailchimp AI,ChatGPT,Beehiiv AI,AI-assisted email newsletter creation and optimization,Writing
+best ai for presentations with data,presentation,Gamma AI,Beautiful.ai,Canva AI,Best for integrating data visualizations in slides,Productivity
+generate quiz questions,education,ChatGPT,Quizgecko,Khanmigo,Automated quiz generation from any topic or content,Education
+write a thesis abstract,writing,Claude AI,ChatGPT,Grammarly AI,Best for formal academic abstract writing,Writing
+check for plagiarism risk,writing,Turnitin AI,Copyleaks,Grammarly AI,AI-powered originality and plagiarism risk detection,Writing
+create a lesson plan,education,ChatGPT,Khanmigo,Claude AI,Structured educational content planning,Education
+best ai for video editing,video_editing,Runway ML,Descript,Adobe Premiere AI,AI-powered video cutting trimming and enhancement,Creative
+transcribe audio to text,audio,Whisper AI,Otter.ai,Rev AI,Most accurate AI audio transcription available,Productivity
+best ai for data visualization,data_analysis,Tableau AI,Julius AI,ChatGPT Code Interpreter,Automated chart and visualization generation,Analytics
+write api documentation,coding,ChatGPT,Claude AI,GitHub Copilot,Best for generating technical documentation,Development
+create a user persona,business,ChatGPT,Claude AI,Notion AI,Marketing persona generation from product description,Business
+analyze website traffic,marketing,Google Analytics AI,Semrush AI,ChatGPT,AI-powered web analytics interpretation,Marketing
+best ai for 3d modeling,design,Spline AI,NVIDIA GET3D,Luma AI,Text to 3D model generation,Design
+generate color palette,design,Coolors AI,Adobe Color AI,Canva AI,AI color harmony and brand palette generation,Design
+write terms and conditions,legal,ChatGPT,Claude AI,DoNotPay,Legal document drafting for websites and apps,Legal
+create an app prototype,development,Framer AI,Uizard,Visily AI,AI-powered UI/UX prototyping from description,Development
+best ai for image upscaling,image_editing,Topaz Photo AI,Adobe Firefly,Let's Enhance,State of the art AI image resolution enhancement,Creative
+detect fake news,research,Perplexity AI,FactCheck AI,ChatGPT,Source verification and fact checking capability,Research
+write a grant proposal,writing,Claude AI,ChatGPT,Grammarly AI,Best for formal funding proposal writing,Writing
+best ai for accessibility,development,ChatGPT,Claude AI,GitHub Copilot,Accessibility audit and WCAG compliance suggestions,Development
+generate test cases,coding,GitHub Copilot,ChatGPT,Cursor AI,Automated unit and integration test generation,Development
+explain a concept simply,education,ChatGPT,Claude AI,Gemini,Best at ELI5 (explain like I'm 5) style explanations,Education
+best ai for brainstorming,productivity,ChatGPT,Claude AI,Notion AI,Creative ideation and divergent thinking support,Productivity
